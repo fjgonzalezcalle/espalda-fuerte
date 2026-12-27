@@ -1,0 +1,12 @@
+:host{display:block}
+#caja{position:absolute;overflow:visible}
+#texto{column-fill:auto;overflow-wrap:break-word;color:var(--tinta);hyphens:auto;-webkit-hyphens:auto;height:100%}
+#texto.justo p{text-align:justify}
+p{margin:0 0 .55em;orphans:2;widows:2}
+h1,h2,h3,h4{line-height:1.2;break-after:avoid;hyphens:none;-webkit-hyphens:none;text-align:start;margin:1em 0 .7em}
+h1{font-size:1.6em}h2{font-size:1.35em}h3{font-size:1.15em}
+#texto *{max-width:100%;background:none!important;float:none!important;position:static!important}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--marca)}
+img,svg{max-width:100%;max-height:var(--alto);object-fit:contain;break-inside:avoid}
+svg{height:var(--alto);width:100%}
+blockquote{margin:.8em 1.2em}pre{white-space:pre-wrap}table{border-collapse:collapse;font-size:.85em}td,th{border:1px solid var(--linea);padding:3px 6px}

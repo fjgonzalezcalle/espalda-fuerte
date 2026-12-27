@@ -10,3 +10,7 @@ Herramienta semanal para entrenar espalda, pecho y cuerpo entero, pensada para a
 Abre `index.html` en el navegador. Fuera de Claude, los datos se guardan en el propio navegador (localStorage).
 
 Orientación general: no sustituye la valoración de un fisioterapeuta.
+
+---
+
+En [`lector-epub/`](lector-epub/) hay otra aplicación independiente: un lector de ePub para Android con diccionario inglés-español.

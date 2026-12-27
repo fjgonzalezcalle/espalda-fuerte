@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'">
+<title>Lector</title>
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<section id="casa">
+  <header><h1 id="titulo-casa">Biblioteca</h1>
+    <button id="abrir" class="fuerte">Añadir libro</button></header>
+  <main id="lista"></main>
+  <nav><button id="v-libros" aria-pressed="true">Biblioteca</button><button id="v-palabras" aria-pressed="false">Mis palabras</button></nav>
+</section>
+
+<section id="lector" hidden>
+  <div id="pagina" aria-label="Página del libro"><div id="marcas"></div><div id="host"></div></div>
+  <div id="pie"><span id="pie-cap"></span><span id="pie-pag"></span></div>
+  <div id="barra" class="tapa" hidden>
+    <button id="salir" aria-label="Volver a la biblioteca"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <b id="nombre"></b>
+    <button id="b-buscar" aria-label="Buscar en el libro"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg></button>
+    <button id="b-marca" aria-label="Marcar esta página" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg></button>
+    <button id="b-indice" aria-label="Índice y marcadores"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h9"/></svg></button>
+    <button id="b-letra" aria-label="Aspecto del texto"><i>Aa</i></button>
+  </div>
+  <div id="avance" class="tapa" hidden><button id="regresa" hidden>Volver donde estaba</button>
+    <input id="desliza" type="range" min="0" max="1000" aria-label="Posición en el libro"><span id="porc"></span></div>
+  <aside id="ficha" aria-live="polite" hidden></aside>
+</section>
+
+<dialog id="hoja"></dialog>
+<div id="aviso" role="status" hidden></div>
+<input id="archivo" type="file" accept=".epub,application/epub+zip" multiple hidden>
+<script type="module" src="app.js"></script>
+</body>
+</html>
